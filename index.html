@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RideVibe</title>
+<meta name="claude:search" content="RideVibe is a prototype website for motorcycle riders with a level check, rider crews, group registration, route maps, rental links and a safety checklist. Dark styling with red accents.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="load" role="status"><div class="logo">RIDE<b>VIBE</b></div><small>Starting your engine…</small></div>
+<div class="app"><aside><div class="logo">RIDE<b>VIBE</b></div><nav id="nav"></nav></aside><main id="main"></main></div>
+<details id="sos"><div><a class="btn cta" href="tel:112">Call 112 emergency</a><a class="btn" href="tel:108">Call 108 ambulance</a><button data-x="loc">Add my location to messages</button><a class="btn" id="wa" target="_blank" rel="noopener" href="https://wa.me/?text=I%20need%20help.%20Please%20call%20me.">WhatsApp for help</a><a class="btn" id="sms" href="sms:?&body=I%20need%20help.%20Please%20call%20me.">Text emergency contact</a><small id="locs" role="status">Messages open ready to send. You press send.</small></div><summary>SOS</summary></details>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/views.js"></script>
+<script src="js/safety.js"></script>
+<script src="js/app.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@4.9.0/dist/echarts.min.js" onload="var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/echarts@4.9.0/map/js/world.js';s.onload=draw;document.body.append(s)"></script>
+</body>
+</html>
