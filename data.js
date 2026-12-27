@@ -1,0 +1,8 @@
+// Questions, places and rental listings
+const LV=['Beginner','Intermediate','Pro'];
+const Q=[['How long have you been riding?',['Under 1 year','1 to 3 years','Over 3 years']],['Longest ride in one day?',['Under 100 km','100 to 300 km','Over 300 km']],['What do you wear on a highway?',['Helmet only','Helmet, jacket, gloves and boots','Sunglasses and a cap'],1],['Braking on a wet road, you should',['Grab the front brake','Brake gently and early with both','Use only the clutch'],1],['On an open straight, a group rides',['Side by side','Staggered with a safe gap','Bumper to bumper'],1]];
+const P={Bengaluru:[12.97,77.59],'Nandi Hills':[13.37,77.68],Chikmagalur:[13.32,75.77],Coorg:[12.42,75.74],Wayanad:[11.61,76.08],Ooty:[11.41,76.7],Mysuru:[12.3,76.64],Gokarna:[14.55,74.32]};
+const M=[12.52,76.9],Y=[12.3,76.64];
+const VIA={'Nandi Hills':[[13.25,77.71]],Chikmagalur:[[13,76.1]],Coorg:[M,Y,[12.46,75.96]],Wayanad:[M,Y,[11.81,76.69]],Ooty:[M,Y,[11.81,76.69]],Mysuru:[M],Gokarna:[[13.34,77.1],[13.93,75.57]]};
+const SOLO={'Nandi Hills':'Short morning ride, a good first solo',Mysuru:'Easy day trip; check which roads allow two-wheelers',Chikmagalur:'Hills and coffee estates for a weekend',Coorg:'Winding roads; avoid heavy monsoon days',Gokarna:'Long coastal trip with a night halt'};
+const RENT=[['Royal Brothers','Bikes, several pickup points','https://www.royalbrothers.com/'],['MotoRentIndia','Bikes, Shantinagar','https://www.motorentindia.com/'],['Twist Throttle','Bikes, BTM Layout','https://twistthrottle.in/'],['RideX Bengaluru','Bikes and scooters','https://www.ridexblr.in/'],['TREKKERS','Riding gear, Nagasandra','https://trekkers.co.in/'],['Outdoor Gear Rental','Riding gear, Bommanahalli','https://www.xdogtrekking.com/']];
